@@ -1,0 +1,183 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Profile Page</title>
+
+</head>
+
+<body>
+
+    <header>
+        <img src="profile pic.jpg" alt="My Photo" class="profile-img">
+        <h1>Ahmed El Deeb</h1>
+        <h5>Computer Science Student | Web Development learner</h5>
+        <hr>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+
+    <div class="container">
+
+        <div id="about" class="card">
+            <h2>About Me</h2>
+            <hr>
+            <p>Hello! I'm Ahmed El Deeb, computer science student with an interest in front-end developoment . I
+                enjoy creating web sites.
+
+
+            </p>
+        </div>
+
+
+
+
+        <div id="education" class="card">
+            <h2>Education</h2>
+            <hr>
+            <ul>
+                <li>High School </li>
+                <li>computer science student at mansoura university </li>
+            </ul>
+        </div>
+
+
+
+
+
+        <div id="skills" class="card">
+            <h2>Personal Skills</h2>
+            <hr>
+            <ul class="skills-list">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Teamwork</li>
+                <li>back-end with c#</li>
+                <li>Problem Solving</li>
+            </ul>
+        </div>
+
+
+
+        <div id="contact" class="card">
+            <h2>Contact Me</h2>
+            <hr>
+            <p><b>Email : </b> ahmedeldeeb2235@gmail.com</p>
+            <p><b>Phone :</b> 01026916864</p>
+            <p>
+                <b>Links : </b>
+                <a href="#">LinkedIn</a> ||
+                <a href="#">GitHub</a> ||
+                <a href="#">Facebook</a>
+            </p>
+        </div>
+
+
+    </div>
+
+</body>
+
+</html> -->
+
+
+
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmed El Deeb | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <button id="theme-toggle" class="theme-btn" aria-label="Toggle Dark Mode">🌙</button>
+        
+        <img src="profile pic.jpg" alt="Ahmed El Deeb" class="profile-img">
+        <h1>Ahmed El Deeb</h1>
+        <p class="subtitle">I'm a <span id="typing-text"></span><span class="cursor">|</span></p>
+        
+        <nav>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#education" class="nav-link">Education</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section id="about" class="card reveal">
+            <h2>About Me</h2>
+            <div class="divider"></div>
+            <p>
+                Hello! I'm <strong>Ahmed El Deeb</strong>, a Computer Science student with a strong interest in 
+                front-end development and back-end technologies. I enjoy creating clean, responsive, and modern websites.
+            </p>
+        </section>
+
+        <section id="education" class="card reveal">
+            <h2>Education</h2>
+            <div class="divider"></div>
+            <ul class="edu-list">
+                <li><strong>Computer Science Student</strong> — Mansoura University</li>
+                <li><strong>High School Graduate</strong></li>
+            </ul>
+        </section>
+
+        <section id="skills" class="card reveal">
+            <h2>Personal & Technical Skills</h2>
+            <div class="divider"></div>
+            <ul class="skills-list">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>Back-end with C#</li>
+                <li>Problem Solving</li>
+                <li>Teamwork</li>
+            </ul>
+        </section>
+
+        <section id="contact" class="card reveal">
+            <h2>Contact Me</h2>
+            <div class="divider"></div>
+            <div class="contact-item">
+                <span><strong>Email:</strong> ahmedeldeeb2235@gmail.com</span>
+                <button class="copy-btn" data-copy="ahmedeldeeb2235@gmail.com">Copy</button>
+            </div>
+            <div class="contact-item">
+                <span><strong>Phone:</strong> 01026916864</span>
+                <button class="copy-btn" data-copy="01026916864">Copy</button>
+            </div>
+            <div class="social-links">
+                <a href="#" class="social-btn">LinkedIn</a>
+                <a href="#" class="social-btn">GitHub</a>
+                <a href="#" class="social-btn">Facebook</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Ahmed El Deeb. All rights reserved.</p>
+    </footer>
+
+    <button id="back-to-top" aria-label="Back to top">↑</button>
+    <div id="toast" class="toast">Copied to clipboard!</div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
